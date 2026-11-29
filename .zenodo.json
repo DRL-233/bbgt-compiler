@@ -1,0 +1,30 @@
+{
+  "title": "bbgt-compiler: Arbitrary-Precision Hyperbolic 9x9 Lattice Compiler and Lean 4 Certificate for Big Boot Gauge Theory (BBGT v2.0)",
+  "upload_type": "software",
+  "description": "A 50-digit arbitrary-precision Python lattice compiler and pure Lean 4.36.0 formal proof certificate implementing the Big Boot Gauge Theory (BBGT v2.0) Hyperbolic 9x9 Transitive Hierarchy on Poincare Dodecahedral Space (S^3/I*).",
+  "creators": [
+    {
+      "name": "Asare-Darko, Matthias",
+      "affiliation": "Darkon Research Laboratory (DRL-233)",
+      "orcid": "0000-0003-1542-2209"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "Big Boot Gauge Theory",
+    "Poincare Dodecahedral Space",
+    "Octonion Algebra",
+    "Cosmological Constant",
+    "Gravitational Constant",
+    "Lean 4",
+    "Formal Verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22003740",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
