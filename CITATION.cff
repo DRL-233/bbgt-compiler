@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, Lean 4 certificate, or the BBGT v2.0 Hyperbolic 9x9 framework in your research, please cite it as below."
 title: "bbgt-compiler: Arbitrary-Precision Hyperbolic 9x9 Lattice Compiler and Lean 4 Certificate for Big Boot Gauge Theory (BBGT v2.0)"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-29
 authors:
   - family-names: "Asare-Darko"
