@@ -1,18 +1,22 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "bbgt-compiler"
-version = "1.0.1"
-description = "Arbitrary-Precision Hyperbolic 9x9 Lattice Compiler and Lean 4 Certificate for Big Boot Gauge Theory (BBGT v2.0)"
+version = "1.0.0"
+description = "Big Boot Gauge Theory (BBGT v2.0) Exact Decimal Physics & S^3/I* Invariant Compiler"
 readme = "README.md"
 requires-python = ">=3.9"
+dependencies = []
 license = { text = "MIT" }
 authors = [
     { name = "Matthias Asare-Darko", email = "drl@darkonresearch.org" }
 ]
-keywords = ["physics", "gauge-theory", "octonions", "cosmology", "bbgt", "lean4", "drl"]
 
-[project.scripts]
-bbgt-compile = "bbgt_compiler.compiler:main"
+[project.urls]
+Homepage = "https://github.com/DRL-233/bbgt-compiler"
+Repository = "https://github.com/DRL-233/bbgt-compiler"
+
+[tool.setuptools.packages.find]
+include = ["bbgt_compiler*"]
